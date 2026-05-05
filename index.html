@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coursue | Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Consider adding an icon library here -->
+</head>
+<body>
+  
+<div class="dashboard-container">
+  <!-- Sidebar -->
+  <nav class="sidebar">
+    <div class="sidebar-top">
+      <div class="logo">
+        <span class="logo-icon">✦</span>
+        <span class="logo-text">COURSUE</span>
+      </div>
+
+      <div class="nav-group">
+        <p class="group-title">OVERVIEW</p>
+        <ul>
+          <li class="active"><i class="icon-dashboard"></i> Dashboard</li>
+          <li><i class="icon-inbox"></i> Inbox</li>
+          <li><i class="icon-lesson"></i> Lesson</li>
+          <li><i class="icon-task"></i> Task</li>
+        </ul>
+      </div>
+
+      <div class="nav-group">
+        <p class="group-title">FRIENDS</p>
+        <div class="friend-item">
+          <img src="/img/member-3.png" alt="Maria">
+          <div>
+            <p class="friend-name">Maria</p>
+            <p class="friend-role">Sr.Software Developer</p>
+          </div>
+        </div>
+
+        <div class="friend-item">
+          <img src="/img/member-2.png" alt="Prashant">
+          <div>
+            <p class="friend-name">Prashant</p>
+            <p class="friend-role">Full Stack Developer</p>
+          </div>
+        </div>
+
+        <div class="friend-item">
+          <img src="/img/member-4.png" alt="Rajkumar">
+          <div>
+            <p class="friend-name">Rajkumar</p>
+            <p class="friend-role">Jr.Software Developer</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="sidebar-bottom">
+      <div class="nav-group">
+        <p class="group-title">SETTINGS</p>
+        <ul>
+          <li><i class="icon-settings"></i> Settings</li>
+          <li class="logout"><i class="icon-logout"></i> Logout</li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <header class="main-header">
+      <div class="search-box">
+        <span class="search-icon">🔍</span>
+        <input type="text" placeholder="Search your course here...">
+      </div>
+      <div class="filter-btn">
+        <span>⚙️</span>
+      </div>
+    </header>
+
+    <section class="hero-banner">
+      <div class="hero-text">
+        <span class="badge">ONLINE COURSE</span>
+        <h1>Sharpen Your Skills With Professional Online Courses</h1>
+        <button class="join-btn">Join Now <span>▶</span></button>
+      </div>
+      <div class="hero-image">
+        <!-- Image would be set via CSS background or an <img> tag here -->
+      </div>
+    </section>
+
+    <!-- Corrected: Single grid for stats -->
+    <section class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-icon purple">🔔</div>
+        <div class="stat-info">
+          <p>2/8 Watched</p>
+          <strong>Product Design</strong>
+        </div>
+        <span class="dots">...</span>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon blue">📘</div>
+        <div class="stat-info">
+          <p>4/10 Watched</p>
+          <strong>UX Research</strong>
+        </div>
+        <span class="dots">...</span>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon orange">🔥</div>
+        <div class="stat-info">
+          <p>1/5 Watched</p>
+          <strong>Visual Design</strong>
+        </div>
+        <span class="dots">...</span>
+      </div>
+    </section>
+
+    <section class="course-section">
+      <div class="section-header">
+        <h2>Continue Watching</h2>
+        <div class="nav-arrows">
+          <button aria-label="Previous">&lt;</button>
+          <button aria-label="Next">&gt;</button>
+        </div>
+      </div>
+
+      <!-- Corrected: Single container for cards -->
+      <div class="course-grid">
+        <!-- Card 1 -->
+        <div class="course-card">
+          <div class="thumbnail">
+            <img src="/img/ad1.png" alt="Course Thumbnail">
+            <span class="category-tag">FRONTEND</span>
+          </div>
+          <h4>Beginner's Guide To Becoming A Professional Frontend Developer</h4>
+          <div class="author">
+            <img src="/img/member-8.png" alt="Author">
+            <div>
+              <p>Prashant Kumar Singh</p>
+              <span>Software Developer</span>
+            </div>
+          </div>
+        </div>
+ <div class="course-card">
+          <div class="thumbnail">
+            <img src="/img/sponsared2.png" alt="Course Thumbnail">
+            <span class="category-tag">FRONTEND</span>
+          </div>
+          <h4>Beginner's Guide To Becoming A Professional Frontend Developer</h4>
+          <div class="author">
+            <img src="/img/member-8.png" alt="Author">
+            <div>
+              <p>Prashant Kumar Singh</p>
+              <span>Software Developer</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="course-card">
+          <div class="thumbnail">
+            <img src="/img/ad2.png" alt="Course Thumbnail">
+            <span class="category-tag">UI/UX</span>
+          </div>
+          <h4>Mastering Modern Interface Design Tools</h4>
+          <div class="author">
+            <img src="/img/member-8.png" alt="Author">
+            <div>
+              <p>Prashant Kumar Singh</p>
+              <span>Software Developer</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Right Panel -->
+  <aside class="right-panel">
+    <div class="profile-header">
+      <div class="avatar-wrapper">
+        <img src="/img/member-7.png" alt="Profile" class="main-avatar">
+      </div>
+      <h3>Good Morning, Prashant</h3>
+      <p>Continue your journey and achieve your target</p>
+      
+      <div class="notif-icons">
+        <button class="icon-btn" title="Notifications">🔔</button>
+        <button class="icon-btn" title="Messages">✉️</button>
+        <button class="icon-btn" title="Settings">⚙️</button>
+      </div>
+    </div>
+
+    <div class="activity-stats">
+      <div class="chart-header">
+        <h4>Your Activity</h4>
+        <div class="chart-bars">
+          <div class="bar" style="height: 40%"></div>
+          <div class="bar" style="height: 60%"></div>
+          <div class="bar active" style="height: 90%"></div>
+          <div class="bar" style="height: 50%"></div>
+          <div class="bar" style="height: 75%"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="mentor-section">
+      <div class="section-flex">
+        <h4>Your Mentor</h4>
+        <button class="add-btn">+</button>
+      </div>
+      
+      <div class="mentor-list">
+        <div class="mentor-card">
+          <img src="/img/member-5.png" alt="Mentor">
+          <div class="mentor-info">
+            <h5>Prashant Kumar Singh</h5>
+            <span>Software Developer</span>
+          </div>
+          <button class="follow-btn">Follow</button>
+        </div>
+      </div>
+      <button class="see-all">See All</button>
+    </div>
+  </aside>
+</div>
+
+</body>
+</html>
